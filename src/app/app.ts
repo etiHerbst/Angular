@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { DiscountRequest } from './discount-request/discount-request';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [DiscountRequest],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

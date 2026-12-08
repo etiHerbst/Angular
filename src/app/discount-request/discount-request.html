@@ -1,0 +1,31 @@
+
+
+<div [ngStyle]="{'direction': language === 'he' ? 'rtl' : 'ltr'}">
+  <h2>בקשה להנחה בארנונה</h2>
+
+<form [formGroup]="arnonaForm" (ngSubmit)="sendRequest()"
+>
+
+  <label>שם:</label>
+  <input type="text" formControlName="name">
+
+  <label>טלפון:</label>
+  <input type="tel" formControlName="phone">
+
+  <label>כתובת:</label>
+  <input type="text" formControlName="address">
+
+  <label>מספר ילדים:</label>
+  <input type="number" formControlName="children">
+
+  <label>הכנסה ממוצעת לנפש:</label>
+  <input type="number" formControlName="income">
+
+  <label>הערות:</label>
+  <textarea formControlName="notes"></textarea>
+
+<button type="button" (click)="sendDate()">
+  שלח
+</button>
+</form>
+</div>
